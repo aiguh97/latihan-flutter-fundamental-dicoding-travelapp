@@ -166,3 +166,6 @@ final List<Tourism> tourismList = [
         'https://ik.imagekit.io/tvlk/blog/2021/12/Destinasi-Wisata-Biak-Numfor-Air-Terjun-Wafsarak-Shutterstock.jpg?tr=dpr-2,w-675',
   ),
 ];
+
+// todo-01-init-01: create a variable that contain a bookmark list
+List<Tourism> bookmarkTourismList = [];
